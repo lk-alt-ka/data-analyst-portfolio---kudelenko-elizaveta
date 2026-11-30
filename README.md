@@ -13,7 +13,7 @@
 - **Excel:** формулы, ВПР, сводные таблицы, графики.
 - **Аналитика и статистика:** описательная статистика, анализ распределений и выбросов, исследование взаимосвязей, проверка статистических гипотез, основы регрессионного анализа.
 - **SQL:** SELECT, WHERE, ORDER BY, LIMIT, JOIN, GROUP BY, HAVING, агрегатные функции (COUNT, SUM, AVG, MIN, MAX), подзапросы, фильтрация и сортировка данных.
-- **Python:** Pandas, NumPy, Matplotlib, Seaborn, очистка и агрегация данных, визуализация, Jupyter Notebook.
+- **Python:** Pandas, NumPy, Matplotlib, очистка и агрегация данных, визуализация.
 - **BI-инструменты:** начальный опыт работы с Yandex DataLens, знакомство с BI Analytics Workspace.
 - **Цифровые инструменты:** Google Workspace (Sheets, Forms, Docs).
   
